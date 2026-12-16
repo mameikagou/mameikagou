@@ -52,18 +52,18 @@
   <rect class="background" width="790" height="176" rx="12" />
   <text class="heading" x="24" y="27">Codex Token Activity</text>
   <text class="caption" x="205" y="27">daily usage · last 365 days</text>
-  <text class="stat-badge" x="530" y="27" text-anchor="end">Peak: 100.0% · Streak: 135d</text>
-  <text class="ticker-item ticker-0" x="766" y="27" text-anchor="end">Recent · 2026-12-15: 8.4%</text>
-  <text class="ticker-item ticker-1" x="766" y="27" text-anchor="end">Recent · 2026-12-14: 4.6%</text>
-  <text class="ticker-item ticker-2" x="766" y="27" text-anchor="end">Recent · 2026-12-13: 7.2%</text>
-  <text class="ticker-item ticker-3" x="766" y="27" text-anchor="end">Recent · 2026-12-12: 100.0%</text>
-  <text class="ticker-item ticker-4" x="766" y="27" text-anchor="end">Recent · 2026-12-11: 3.2%</text>
-  <text class="ticker-item ticker-5" x="766" y="27" text-anchor="end">Recent · 2026-12-10: 12.1%</text>
-  <text class="ticker-item ticker-6" x="766" y="27" text-anchor="end">Recent · 2026-12-09: 1.2%</text>
+  <text class="stat-badge" x="530" y="27" text-anchor="end">Peak: 100.0% · Streak: 136d</text>
+  <text class="ticker-item ticker-0" x="766" y="27" text-anchor="end">Recent · 2026-12-16: 100.0%</text>
+  <text class="ticker-item ticker-1" x="766" y="27" text-anchor="end">Recent · 2026-12-15: 65.4%</text>
+  <text class="ticker-item ticker-2" x="766" y="27" text-anchor="end">Recent · 2026-12-14: 24.6%</text>
+  <text class="ticker-item ticker-3" x="766" y="27" text-anchor="end">Recent · 2026-12-13: 38.1%</text>
+  <text class="ticker-item ticker-4" x="766" y="27" text-anchor="end">Recent · 2026-12-12: 100.0%</text>
+  <text class="ticker-item ticker-5" x="766" y="27" text-anchor="end">Recent · 2026-12-11: 1.9%</text>
+  <text class="ticker-item ticker-6" x="766" y="27" text-anchor="end">Recent · 2026-12-10: 7.0%</text>
   <rect class="day level-0" x="24" y="48" width="11" height="11" rx="2"><title>2025-12-14</title></rect>
   <rect class="day level-0" x="24" y="62" width="11" height="11" rx="2"><title>2025-12-15</title></rect>
   <rect class="day level-0" x="24" y="76" width="11" height="11" rx="2"><title>2025-12-16</title></rect>
-  <rect class="day level-0" x="24" y="90" width="11" height="11" rx="2"><title>2025-12-17: 0.00%</title></rect>
+  <rect class="day level-0" x="24" y="90" width="11" height="11" rx="2"><title>2025-12-17</title></rect>
   <rect class="day level-0" x="24" y="104" width="11" height="11" rx="2"><title>2025-12-18: 0.00%</title></rect>
   <rect class="day level-0" x="24" y="118" width="11" height="11" rx="2"><title>2025-12-19: 0.00%</title></rect>
   <rect class="day level-0" x="24" y="132" width="11" height="11" rx="2"><title>2025-12-20: 0.00%</title></rect>
@@ -394,41 +394,41 @@
   <rect class="day level-2" x="682" y="76" width="11" height="11" rx="2"><title>2026-11-10: 34.80%</title></rect>
   <rect class="day level-3" x="682" y="90" width="11" height="11" rx="2"><title>2026-11-11: 57.81%</title></rect>
   <rect class="day level-2" x="682" y="104" width="11" height="11" rx="2"><title>2026-11-12: 29.55%</title></rect>
-  <rect class="day level-2" x="682" y="118" width="11" height="11" rx="2"><title>2026-11-13: 35.29%</title></rect>
-  <rect class="day level-1" x="682" y="132" width="11" height="11" rx="2"><title>2026-11-14: 9.03%</title></rect>
-  <rect class="day level-1" x="696" y="48" width="11" height="11" rx="2"><title>2026-11-15: 18.53%</title></rect>
-  <rect class="day level-5" x="696" y="62" width="11" height="11" rx="2"><title>2026-11-16: 100.00%</title></rect>
-  <rect class="day level-3" x="696" y="76" width="11" height="11" rx="2"><title>2026-11-17: 57.25%</title></rect>
-  <rect class="day level-1" x="696" y="90" width="11" height="11" rx="2"><title>2026-11-18: 17.89%</title></rect>
-  <rect class="day level-1" x="696" y="104" width="11" height="11" rx="2"><title>2026-11-19: 16.11%</title></rect>
-  <rect class="day level-2" x="696" y="118" width="11" height="11" rx="2"><title>2026-11-20: 35.46%</title></rect>
-  <rect class="day level-1" x="696" y="132" width="11" height="11" rx="2"><title>2026-11-21: 9.58%</title></rect>
-  <rect class="day level-1" x="710" y="48" width="11" height="11" rx="2"><title>2026-11-22: 19.17%</title></rect>
-  <rect class="day level-1" x="710" y="62" width="11" height="11" rx="2"><title>2026-11-23: 9.36%</title></rect>
-  <rect class="day level-1" x="710" y="76" width="11" height="11" rx="2"><title>2026-11-24: 7.90%</title></rect>
-  <rect class="day level-1" x="710" y="90" width="11" height="11" rx="2"><title>2026-11-25: 17.84%</title></rect>
-  <rect class="day level-1" x="710" y="104" width="11" height="11" rx="2"><title>2026-11-26: 3.88%</title></rect>
-  <rect class="day level-1" x="710" y="118" width="11" height="11" rx="2"><title>2026-11-27: 3.56%</title></rect>
-  <rect class="day level-1" x="710" y="132" width="11" height="11" rx="2"><title>2026-11-28: 2.96%</title></rect>
-  <rect class="day level-1" x="724" y="48" width="11" height="11" rx="2"><title>2026-11-29: 0.60%</title></rect>
-  <rect class="day level-1" x="724" y="62" width="11" height="11" rx="2"><title>2026-11-30: 2.24%</title></rect>
-  <rect class="day level-1" x="724" y="76" width="11" height="11" rx="2"><title>2026-12-01: 0.68%</title></rect>
-  <rect class="day level-1" x="724" y="90" width="11" height="11" rx="2"><title>2026-12-02: 1.00%</title></rect>
-  <rect class="day level-1" x="724" y="104" width="11" height="11" rx="2"><title>2026-12-03: 0.30%</title></rect>
-  <rect class="day level-2" x="724" y="118" width="11" height="11" rx="2"><title>2026-12-04: 38.34%</title></rect>
-  <rect class="day level-1" x="724" y="132" width="11" height="11" rx="2"><title>2026-12-05: 2.65%</title></rect>
-  <rect class="day level-1" x="738" y="48" width="11" height="11" rx="2"><title>2026-12-06: 2.72%</title></rect>
-  <rect class="day level-1" x="738" y="62" width="11" height="11" rx="2"><title>2026-12-07: 11.56%</title></rect>
-  <rect class="day level-1" x="738" y="76" width="11" height="11" rx="2"><title>2026-12-08: 5.13%</title></rect>
-  <rect class="day level-1" x="738" y="90" width="11" height="11" rx="2"><title>2026-12-09: 1.18%</title></rect>
-  <rect class="day level-1" x="738" y="104" width="11" height="11" rx="2"><title>2026-12-10: 12.08%</title></rect>
-  <rect class="day level-1" x="738" y="118" width="11" height="11" rx="2"><title>2026-12-11: 3.20%</title></rect>
+  <rect class="day level-2" x="682" y="118" width="11" height="11" rx="2"><title>2026-11-13: 20.57%</title></rect>
+  <rect class="day level-1" x="682" y="132" width="11" height="11" rx="2"><title>2026-11-14: 5.26%</title></rect>
+  <rect class="day level-1" x="696" y="48" width="11" height="11" rx="2"><title>2026-11-15: 10.80%</title></rect>
+  <rect class="day level-3" x="696" y="62" width="11" height="11" rx="2"><title>2026-11-16: 58.29%</title></rect>
+  <rect class="day level-2" x="696" y="76" width="11" height="11" rx="2"><title>2026-11-17: 33.37%</title></rect>
+  <rect class="day level-1" x="696" y="90" width="11" height="11" rx="2"><title>2026-11-18: 10.43%</title></rect>
+  <rect class="day level-1" x="696" y="104" width="11" height="11" rx="2"><title>2026-11-19: 9.39%</title></rect>
+  <rect class="day level-2" x="696" y="118" width="11" height="11" rx="2"><title>2026-11-20: 20.67%</title></rect>
+  <rect class="day level-1" x="696" y="132" width="11" height="11" rx="2"><title>2026-11-21: 5.58%</title></rect>
+  <rect class="day level-1" x="710" y="48" width="11" height="11" rx="2"><title>2026-11-22: 11.17%</title></rect>
+  <rect class="day level-1" x="710" y="62" width="11" height="11" rx="2"><title>2026-11-23: 5.46%</title></rect>
+  <rect class="day level-1" x="710" y="76" width="11" height="11" rx="2"><title>2026-11-24: 4.61%</title></rect>
+  <rect class="day level-1" x="710" y="90" width="11" height="11" rx="2"><title>2026-11-25: 10.40%</title></rect>
+  <rect class="day level-1" x="710" y="104" width="11" height="11" rx="2"><title>2026-11-26: 2.26%</title></rect>
+  <rect class="day level-1" x="710" y="118" width="11" height="11" rx="2"><title>2026-11-27: 2.08%</title></rect>
+  <rect class="day level-1" x="710" y="132" width="11" height="11" rx="2"><title>2026-11-28: 1.72%</title></rect>
+  <rect class="day level-1" x="724" y="48" width="11" height="11" rx="2"><title>2026-11-29: 0.35%</title></rect>
+  <rect class="day level-1" x="724" y="62" width="11" height="11" rx="2"><title>2026-11-30: 1.30%</title></rect>
+  <rect class="day level-1" x="724" y="76" width="11" height="11" rx="2"><title>2026-12-01: 0.40%</title></rect>
+  <rect class="day level-1" x="724" y="90" width="11" height="11" rx="2"><title>2026-12-02: 0.58%</title></rect>
+  <rect class="day level-1" x="724" y="104" width="11" height="11" rx="2"><title>2026-12-03: 0.17%</title></rect>
+  <rect class="day level-2" x="724" y="118" width="11" height="11" rx="2"><title>2026-12-04: 22.35%</title></rect>
+  <rect class="day level-1" x="724" y="132" width="11" height="11" rx="2"><title>2026-12-05: 1.54%</title></rect>
+  <rect class="day level-1" x="738" y="48" width="11" height="11" rx="2"><title>2026-12-06: 1.58%</title></rect>
+  <rect class="day level-1" x="738" y="62" width="11" height="11" rx="2"><title>2026-12-07: 6.74%</title></rect>
+  <rect class="day level-1" x="738" y="76" width="11" height="11" rx="2"><title>2026-12-08: 2.99%</title></rect>
+  <rect class="day level-1" x="738" y="90" width="11" height="11" rx="2"><title>2026-12-09: 0.69%</title></rect>
+  <rect class="day level-1" x="738" y="104" width="11" height="11" rx="2"><title>2026-12-10: 7.04%</title></rect>
+  <rect class="day level-1" x="738" y="118" width="11" height="11" rx="2"><title>2026-12-11: 1.87%</title></rect>
   <rect class="day level-5" x="738" y="132" width="11" height="11" rx="2"><title>2026-12-12: 100.00%</title></rect>
-  <rect class="day level-1" x="752" y="48" width="11" height="11" rx="2"><title>2026-12-13: 7.18%</title></rect>
-  <rect class="day level-1" x="752" y="62" width="11" height="11" rx="2"><title>2026-12-14: 4.65%</title></rect>
-  <rect class="day level-1" x="752" y="76" width="11" height="11" rx="2"><title>2026-12-15: 8.35%</title></rect>
-  <rect class="day level-0" x="752" y="90" width="11" height="11" rx="2"><title>2026-12-16: 0.00%</title></rect>
-  <rect class="day level-0" x="752" y="104" width="11" height="11" rx="2"><title>2026-12-17</title></rect>
+  <rect class="day level-2" x="752" y="48" width="11" height="11" rx="2"><title>2026-12-13: 38.05%</title></rect>
+  <rect class="day level-2" x="752" y="62" width="11" height="11" rx="2"><title>2026-12-14: 24.64%</title></rect>
+  <rect class="day level-4" x="752" y="76" width="11" height="11" rx="2"><title>2026-12-15: 65.37%</title></rect>
+  <rect class="day level-5" x="752" y="90" width="11" height="11" rx="2"><title>2026-12-16: 100.00%</title></rect>
+  <rect class="day level-0" x="752" y="104" width="11" height="11" rx="2"><title>2026-12-17: 0.00%</title></rect>
   <rect class="day level-0" x="752" y="118" width="11" height="11" rx="2"><title>2026-12-18</title></rect>
   <rect class="day level-0" x="752" y="132" width="11" height="11" rx="2"><title>2026-12-19</title></rect>
   <text class="month" x="52" y="160">Jan</text>
