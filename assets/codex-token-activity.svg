@@ -53,19 +53,19 @@
   <text class="heading" x="24" y="27">Codex Token Activity</text>
   <text class="caption" x="205" y="27">daily usage · last 365 days</text>
   <text class="stat-badge" x="530" y="27" text-anchor="end">Peak: 100.0% · Streak: 0d</text>
-  <text class="ticker-item ticker-0" x="766" y="27" text-anchor="end">Recent · 2026-12-23: 0.0%</text>
-  <text class="ticker-item ticker-1" x="766" y="27" text-anchor="end">Recent · 2026-12-22: 0.0%</text>
-  <text class="ticker-item ticker-2" x="766" y="27" text-anchor="end">Recent · 2026-12-21: 0.0%</text>
-  <text class="ticker-item ticker-3" x="766" y="27" text-anchor="end">Recent · 2026-12-20: 100.0%</text>
-  <text class="ticker-item ticker-4" x="766" y="27" text-anchor="end">Recent · 2026-12-19: 59.2%</text>
-  <text class="ticker-item ticker-5" x="766" y="27" text-anchor="end">Recent · 2026-12-18: 2.4%</text>
-  <text class="ticker-item ticker-6" x="766" y="27" text-anchor="end">Recent · 2026-12-17: 40.6%</text>
+  <text class="ticker-item ticker-0" x="766" y="27" text-anchor="end">Recent · 2026-12-25: 0.0%</text>
+  <text class="ticker-item ticker-1" x="766" y="27" text-anchor="end">Recent · 2026-12-24: 0.0%</text>
+  <text class="ticker-item ticker-2" x="766" y="27" text-anchor="end">Recent · 2026-12-23: 0.0%</text>
+  <text class="ticker-item ticker-3" x="766" y="27" text-anchor="end">Recent · 2026-12-22: 0.0%</text>
+  <text class="ticker-item ticker-4" x="766" y="27" text-anchor="end">Recent · 2026-12-21: 0.0%</text>
+  <text class="ticker-item ticker-5" x="766" y="27" text-anchor="end">Recent · 2026-12-20: 100.0%</text>
+  <text class="ticker-item ticker-6" x="766" y="27" text-anchor="end">Recent · 2026-12-19: 59.2%</text>
   <rect class="day level-0" x="24" y="48" width="11" height="11" rx="2"><title>2025-12-21</title></rect>
   <rect class="day level-0" x="24" y="62" width="11" height="11" rx="2"><title>2025-12-22</title></rect>
   <rect class="day level-0" x="24" y="76" width="11" height="11" rx="2"><title>2025-12-23</title></rect>
   <rect class="day level-0" x="24" y="90" width="11" height="11" rx="2"><title>2025-12-24</title></rect>
-  <rect class="day level-0" x="24" y="104" width="11" height="11" rx="2"><title>2025-12-25: 0.00%</title></rect>
-  <rect class="day level-0" x="24" y="118" width="11" height="11" rx="2"><title>2025-12-26: 0.00%</title></rect>
+  <rect class="day level-0" x="24" y="104" width="11" height="11" rx="2"><title>2025-12-25</title></rect>
+  <rect class="day level-0" x="24" y="118" width="11" height="11" rx="2"><title>2025-12-26</title></rect>
   <rect class="day level-0" x="24" y="132" width="11" height="11" rx="2"><title>2025-12-27: 0.00%</title></rect>
   <rect class="day level-0" x="38" y="48" width="11" height="11" rx="2"><title>2025-12-28: 0.00%</title></rect>
   <rect class="day level-0" x="38" y="62" width="11" height="11" rx="2"><title>2025-12-29: 0.00%</title></rect>
@@ -429,8 +429,8 @@
   <rect class="day level-0" x="752" y="76" width="11" height="11" rx="2"><title>2026-12-22: 0.00%</title></rect>
   <rect class="day level-0" x="752" y="90" width="11" height="11" rx="2"><title>2026-12-23: 0.00%</title></rect>
   <rect class="day level-0" x="752" y="104" width="11" height="11" rx="2"><title>2026-12-24: 0.00%</title></rect>
-  <rect class="day level-0" x="752" y="118" width="11" height="11" rx="2"><title>2026-12-25</title></rect>
-  <rect class="day level-0" x="752" y="132" width="11" height="11" rx="2"><title>2026-12-26</title></rect>
+  <rect class="day level-0" x="752" y="118" width="11" height="11" rx="2"><title>2026-12-25: 0.00%</title></rect>
+  <rect class="day level-0" x="752" y="132" width="11" height="11" rx="2"><title>2026-12-26: 0.00%</title></rect>
   <text class="month" x="38" y="160">Jan</text>
   <text class="month" x="108" y="160">Feb</text>
   <text class="month" x="164" y="160">Mar</text>
